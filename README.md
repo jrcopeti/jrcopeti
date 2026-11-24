@@ -1,6 +1,6 @@
 # Hi 👋🏻 I'm José, a Product & Full Stack Engineer building AI agents.
 
-I'm based in Berlin. I build web apps in TypeScript, React and Next.js, and AI agents in TypeScript and Python. Claude Code is my daily engineering tool, and my side projects are about agent engineering: the harness around the model, its context and memory, the loops that run it on a schedule, and the guardrails and evals that make it safe to leave unattended.
+I'm based in Berlin. I build web apps in TypeScript, React and Next.js, and AI agents in TypeScript and Python. 
 
 ### 🤖 What I'm building
 
