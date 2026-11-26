@@ -1,4 +1,4 @@
-# Hi 👋🏻 I'm José, a Product & Full Stack Engineer building AI agents.
+# Hi I'm José, a Product & Full Stack Engineer building AI agents.
 
 I'm based in Berlin. I build web apps in TypeScript, React and Next.js, and AI agents in TypeScript and Python. 
 
