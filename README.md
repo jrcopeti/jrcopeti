@@ -1,24 +1,16 @@
-# Hi I'm José, a Product & Full Stack Engineer building AI agents.
+# Hi I'm José.
 
-I'm based in Berlin. I build web apps in TypeScript, React and Next.js, and AI agents in TypeScript and Python. 
-
-### 🤖 What I'm building
-
-- **[Telma](https://github.com/jrcopeti/telma)**: an always-on agent on a Linux VPS (Hermes Agent, Discord, cron) that runs my second brain. She captures notes from chat, answers questions with links to them and files the inbox twice a day. Sandboxed, guarded by hooks, and checked by an eval suite for triage accuracy and private-data leaks.
-- **[ticket-bay-bot](https://github.com/jrcopeti/ticket-bay-bot)**: an agent that turns bug-report emails into pull requests. It reproduces the bug with a failing test, fixes it and opens a PR behind a test gate, with a per-run GitHub App token and an egress allowlist.
-- **[Trip AI](https://github.com/jrcopeti/trip-ai)**: an AI travel planner in Next.js, Prisma and PostgreSQL. Claude turns traveller input into itineraries through strict tool use, and Zod validates the output.
+I'm based in Berlin and I'm building AI agents.
 
 ### 🛠 Tech Stack
 
 **AI & Agents**
 ![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?logo=claude&logoColor=white)
-![Anthropic API](https://img.shields.io/badge/-Anthropic%20API-191919?logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/-MCP-000000)
+![Codex](https://img.shields.io/badge/-Codex-6566F1)
+![Hermes Agent](https://img.shields.io/badge/-Hermes%20Agent-5A3FC0)
 ![OpenAI API](https://img.shields.io/badge/-OpenAI%20API-412991)
 ![OpenRouter](https://img.shields.io/badge/-OpenRouter-6566F1)
-![Hermes Agent](https://img.shields.io/badge/-Hermes%20Agent-5A3FC0)
-![Agent Evals](https://img.shields.io/badge/-Agent%20Evals-2E7D32)
-![GitHub Copilot](https://img.shields.io/badge/-Copilot-FFFFFF?logo=githubcopilot&logoColor=black)
+
 
 **Languages**
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -50,8 +42,6 @@ I'm based in Berlin. I build web apps in TypeScript, React and Next.js, and AI a
 ![tRPC](https://img.shields.io/badge/-tRPC-2596BE?logo=trpc&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?logo=graphql&logoColor=white)
 ![REST API](https://img.shields.io/badge/-REST-000000)
-![Webhooks](https://img.shields.io/badge/-Webhooks-000000)
-![Ruby on Rails](https://img.shields.io/badge/-Rails-CC0000?logo=rubyonrails&logoColor=white)
 
 **Databases & ORMs**
 ![PostgreSQL](https://img.shields.io/badge/-Postgres-4169E1?logo=postgresql&logoColor=white)
@@ -82,9 +72,9 @@ I'm based in Berlin. I build web apps in TypeScript, React and Next.js, and AI a
 
 ---
 
-### 🧠 Engineering Practices
+### 🧠 AI Agent Engineering Practices
 
-Agent harness design · Agent evals · Prompt-injection defence · Sandboxing · TDD · RFCs & ADRs · Technical Writing · Accessibility · Code Review · Agile (Scrum/Kanban)
+Harness · Verification · Review · Memory · Review  · Memory · Loop · MCP · Unit, Integration, E2E, mutation and adversarial testing · Evals 
 
 ---
 
