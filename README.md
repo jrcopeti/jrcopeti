@@ -74,7 +74,7 @@ I'm based in Berlin and I'm building AI agents.
 
 ### 🧠 AI Agent Engineering Practices
 
-Harness · Verification · Review · Memory · Review  · Memory · Loop · MCP · Unit, Integration, E2E, mutation and adversarial testing · Evals 
+Harness · Verification · Review  · Memory · Loop · MCP · Unit, Integration, E2E, mutation and adversarial testing · Evals 
 
 ---
 
